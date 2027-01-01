@@ -1,7 +1,7 @@
 {
   "name": "monoproject-mcp",
   "version": "1.2.0",
-  "description": "MCP server for MONOProject — full API coverage for project management from Claude Code",
+  "description": "Official MCP server for MONO Project (monoproject.dev) — 111 tools across 24 modules for Agile project management, PM Hub, Bug Hub, Knowledge Base, and EDU accelerators (not related to .NET Mono).",
   "license": "MIT",
   "author": "MONO Studio",
   "keywords": [
@@ -9,8 +9,14 @@
     "model-context-protocol",
     "mcp-server",
     "project-management",
-    "claude",
-    "monoproject"
+    "task-tracker",
+    "agile",
+    "scrum",
+    "okr",
+    "claude-code",
+    "cursor",
+    "monoproject",
+    "mono-project"
   ],
   "repository": {
     "type": "git",

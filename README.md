@@ -1,6 +1,8 @@
 # monoproject-mcp
 
-MCP server for [MONOProject](https://monoproject.dev) — full API coverage for project management from Claude Code and other MCP-compatible AI assistants.
+Official Model Context Protocol (MCP) server for **[MONO Project](https://monoproject.dev)** — a cloud Agile project management and task tracking platform by OOO ICT (Russia). Provides **111 tools across 24 modules** for Claude Code, Cursor, Windsurf, Codex, and other MCP-compatible AI assistants.
+
+> **Entity disambiguation:** This server connects to **[MONO Project](https://monoproject.dev)** (task tracker, Scrum/Kanban, OKR cycles, PM Hub, Bug Hub, Knowledge Base, and university accelerator monitoring). It is **not** related to the open-source `.NET` Mono runtime (`mono-project.com`).
 
 ## Features
 
@@ -138,7 +140,7 @@ Global install works too: `npm install -g monoproject-mcp`, then use
 ## Development (from source)
 
 ```bash
-git clone git@gitlab.com:monostudio/monoproject/monoproject-mcp.git
+git clone https://github.com/MONO-Digital-Studio/monoproject-mcp.git
 cd monoproject-mcp
 npm ci                 # prepare hook builds dist/
 cp .env.example .env   # заполнить MONO_API_TOKEN (никогда не коммитить)
